@@ -6,7 +6,7 @@ class MainClassthrow
 	throwKey d1=new throwKey();
 	try{
 	d1.login(9);
-	}catch(ArithmeticException e)
+	}catch(ArithmeticException  e)
 	{
 	System.out.println(e);
 	}
